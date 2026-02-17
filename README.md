@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flight Search UI (React + Vite)
 
 This workspace contains a small React + Vite frontend demonstrating a clean, componentized flight search UI.
@@ -27,3 +28,6 @@ Files of interest
 - `src/components/SearchOutput.jsx` — displays the selected search payload
 
 If you want, I can add the .NET backend API next and wire it into the project.
+=======
+# flightsearchui
+>>>>>>> 6e3f78f1f9e963569a718195612bd7c64c8ecd1a
